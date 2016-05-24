@@ -2,5 +2,5 @@
 * [Commands](https://github.com/MaelstromPhx/BeyondTheGrave/wiki/Commands)
 
 # Mechanics
-* [Death Zombies]()
+* [Death Zombies](https://github.com/MaelstromPhx/BeyondTheGrave/wiki/Death-Zombies)
 * [Inventory Backup]()
